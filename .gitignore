@@ -1,0 +1,14 @@
+# .gitignore
+
+# Laravel
+/vendor
+/node_modules
+/public/storage
+/storage/*.key
+.env
+Homestead.yaml
+Homestead.json
+
+# Docker
+docker-compose.override.yml
+*.log
